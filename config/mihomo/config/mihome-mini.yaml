@@ -122,7 +122,7 @@ sniffer:
 # 入站（OpenClash 若启用 Fake-IP 增强/混合模式，请确保此处与插件运行模式不冲突）
 tun:
   enable: true
-  stack: mixed   ## 可选 mixed / gvisor / system，软路由内存充足建议 mixed 或 system
+  stack: gvisor   ## 可选 mixed / gvisor / system，软路由内存充足建议 mixed 或 system
   dns-hijack: ["any:53", "tcp://any:53"]
   auto-route: true
   auto-redirect: true
