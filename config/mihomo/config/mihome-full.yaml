@@ -469,7 +469,6 @@ rules:
   - DOMAIN-SUFFIX,speedtest.cn,DIRECT
   - DOMAIN-SUFFIX,msftconnecttest.com,DIRECT
   - DOMAIN-SUFFIX,msftncsi.com,DIRECT
-  - DOMAIN-SUFFIX,op.58nas.top,DIRECT
 
   # ==========================================
   # 海外及专项代理分流规则
